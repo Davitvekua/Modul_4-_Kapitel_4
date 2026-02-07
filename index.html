@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .bodyEl {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        font-size: 1.2rem;
+        margin-top: 10px;
+        background-color: rgb(200, 208, 214);
+        padding: 2px;
+        border: 2px solid #4e4a4a;
+      }
+    </style>
+    <script src="./index.js" defer></script>
+  </head>
+  <body>
+    <button onclick="adder()">ADD</button>
+    <button onclick="deleteItems()">Delete</button>
+    <button onclick="cleanItems()">Clean</button>
+    <button onclick="reload()">Reload</button>
+
+    <div id="newblockEl"></div>
+  </body>
+</html>
